@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1098551574502",
+    "project_id": "ecomerceapp-5538c",
+    "storage_bucket": "ecomerceapp-5538c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098551574502:android:ebc6574b0da8d34df0a027",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIQqTVQfONE8FPOjdpPi2QQ-d6vcWgF-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
